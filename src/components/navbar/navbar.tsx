@@ -202,7 +202,7 @@ export const Navbar = () => {
               backgroundColor: "#4dabf7",
               transition: { type: "tween" },
             }}
-            href="/my-cv/OkoroJames_FrontendEngineer.pdf"
+            href="/my-cv/Okoro_James_Software_Engineer_CV.pdf"
             className="shadow-[0_0_0_1.3px] shadow-primary-200 px-4 py-2 rounded-md"
             target="_blank"
           >
@@ -297,7 +297,7 @@ export const Navbar = () => {
 
               <div className="shrink-0 border-t border-light-200/10 p-5">
                 <Mlink
-                  href="/my-cv/OkoroJames_FrontendEngineer.pdf"
+                  href="/my-cv/Okoro_James_Software_Engineer_CV.pdf"
                   target="_blank"
                   className="flex w-full items-center justify-center gap-2 rounded-md border border-primary-100 px-4 py-3 font-SF_Mono text-sm text-primary-100 transition-colors hover:bg-primary-100 hover:text-dark-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-100"
                   onClick={closeMenu}

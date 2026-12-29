@@ -1,2 +1,14 @@
 [build.environment]
   NODE_VERSION = "24"
+
+  [[redirects]]
+  from = "/my-cv/OkoroJames_FrontendEngineer.pdf"
+  to = "/my-cv/Okoro_James_Software_Engineer_CV.pdf"
+  status = 200
+  force = true
+
+  [[redirects]]
+  from = "/my-cv/OkoroJames_FrontendDeveloperCV.pdf"
+  to = "/my-cv/Okoro_James_Software_Engineer_CV.pdf"
+  status = 200
+  force = true

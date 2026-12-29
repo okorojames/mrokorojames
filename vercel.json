@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/my-cv/OkoroJames_FrontendEngineer.pdf",
+      "destination": "/my-cv/Okoro_James_Software_Engineer_CV.pdf"
+    },
+    {
+      "source": "/my-cv/OkoroJames_FrontendDeveloperCV.pdf",
+      "destination": "/my-cv/Okoro_James_Software_Engineer_CV.pdf"
+    }
+  ]
+}
