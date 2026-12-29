@@ -1,13 +1,15 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "rewrites": [
+  "redirects": [
     {
       "source": "/my-cv/OkoroJames_FrontendEngineer.pdf",
-      "destination": "/my-cv/Okoro_James_Software_Engineer_CV.pdf"
+      "destination": "/my-cv/Okoro_James_Software_Engineer_CV.pdf",
+      "permanent": true
     },
     {
       "source": "/my-cv/OkoroJames_FrontendDeveloperCV.pdf",
-      "destination": "/my-cv/Okoro_James_Software_Engineer_CV.pdf"
+      "destination": "/my-cv/Okoro_James_Software_Engineer_CV.pdf",
+      "permanent": true
     }
   ]
 }
