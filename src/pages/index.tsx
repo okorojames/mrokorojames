@@ -22,15 +22,6 @@ export default function Home() {
               url: "https://www.okorojames.com",
               description:
                 "Software Engineer Portfolio — React, Next.js, TypeScript",
-              potentialAction: {
-                "@type": "SearchAction",
-                target: {
-                  "@type": "EntryPoint",
-                  urlTemplate:
-                    "https://www.okorojames.com/search?q={search_term_string}",
-                },
-                "query-input": "required name=search_term_string",
-              },
             }),
           }}
         />

@@ -36,7 +36,7 @@ export const FirstSection = () => {
           I&apos;m always eager to learn new technologies and improve my craft.
         </p>
         <Link
-          href="/my-cv/OkoroJames_FrontendEngineer.pdf"
+          href="/my-cv/Okoro_James_Software_Engineer_CV.pdf"
           className="self-start shadow-[0_0_0_1.3px] shadow-primary-200 px-4 py-2 rounded-md"
           target="_blank"
         >
